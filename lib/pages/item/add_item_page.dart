@@ -68,7 +68,7 @@ class AddItemPageState extends State<AddItemPage> {
     return Container(
       decoration: const BoxDecoration(
         gradient: LinearGradient(
-          colors: [Color(0xFF7209B7), Color(0xFFFF006E)],
+          colors: [Color(0xFF800000), Color(0xFF00F5FF)], // Maroon → Neon Cyan
           begin: Alignment.topLeft,
           end: Alignment.bottomRight,
         ),
@@ -160,14 +160,16 @@ class AddItemPageState extends State<AddItemPage> {
                   children: [
                     ClipRRect(
                       borderRadius: BorderRadius.circular(12),
-                      child: Image.file(_image!, height: 180, fit: BoxFit.cover),
+                      child: Image.file(_image!,
+                          height: 180, fit: BoxFit.cover),
                     ),
                     const SizedBox(height: 8),
                     TextButton(
                       onPressed: () => setState(() => _image = null),
                       child: Text(
                         'Re-pick Image',
-                        style: GoogleFonts.poppins(color: Colors.white70),
+                        style:
+                        GoogleFonts.poppins(color: Colors.white70),
                       ),
                     ),
                   ],
